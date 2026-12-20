@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/resume_classifier.joblib
+data/cleaned_resumes.csv
+data/resumes_with_skills.csv
